@@ -1,0 +1,38 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore environment files
+.env
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore data directories
+data/bronze/
+data/cache/
+data/raw/
+data/rejected/
+data/silver/
+data/gold/
+
+# Ignore model files
+models/*.pkl
+models/*.parquet
+models/*.json
+
+# Ignore outputs
+outputs/
+
+# Ignore node_modules (if using Node.js)
+node_modules/
+
+# Ignore pipeline artifacts (if applicable)
+pipeline/
+
+# Ignore package-lock.json (optional, if using npm)
+package-lock.json
